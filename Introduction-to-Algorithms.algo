@@ -2,12 +2,15 @@
 ALGORITHM  Sentence_Analysis
 
 VAR
-/* declaration of the variable */
+/* declaration  the variables */
 ch : CHAR ;
 length , words , vowels : INTEGER ;
 
-BIGIN 
-// START ALGO 
+BEGIN
+
+            // START ALGO 
+
+
 length:=0;
 words:=1; // words start with 1 because is not ending with space
 vowels:=0;
@@ -26,10 +29,11 @@ WHILE(ch <> '.') DO
     vowels := vowels + 1 ;
     END_IF
     Read(ch);
-END_WHLIE
+END_WHILE
 
 Write(" sentence length:" , length);
 Write(" Number words:",words);
 Write(" Number vowels:",vowels);
-
+          
+             // END ALGO
 END
